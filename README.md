@@ -1,4 +1,4 @@
-# Artificial Neural Network (ANN) Lab Experiments
+# Deep Learning Lab Experiments
 
 ## 📌 Project Overview
 
